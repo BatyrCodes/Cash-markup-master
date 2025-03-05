@@ -1,0 +1,90 @@
+<!--#include virtual="../header/header.shtml" -->
+<div class="branches-container" data-element="branches-container"> 
+<h2 class="table-caption">КАСИ <span class="table-caption_gray"> ПІДПРИЄМСТВА</span></h2>
+
+<div class="table-container" data-element="table-container">
+<table data-element="branches-table" class="branches__table">
+    <tr>
+        <th class="table-cell ">№</th>
+        <th class="table-cell">Найменування</th>
+        <th class="table-cell">Місцезнаходження</th>
+        <th class="table-cell work-hours" data-element="td-hidden_xs">Режим роботи</th>
+        <th class="table-cell" data-element="td-hidden_sm">Перелік фінансовіх послуг</th>
+        <th data-element="td-hidden" class="table-cell hidden">Перелік платіжних послуг</th>
+        <th data-element="td-hidden" class="table-cell hidden">Керівник підрозділу</th>
+        <th data-element="td-hidden" class="table-cell hidden">Номер телефону для звернень і режим його роботи</th>
+        <th data-element="td-hidden" class="table-cell hidden">Адреса електронної скриньки та поштової адреси для листування з підрозділом</th>
+        <th data-element="td-hidden" class="table-cell hidden">Дата закриття та контактна інформація для звернень</th>
+        <th data-element="td-hidden"class="table-cell hidden">Дата відкриття</th>
+        <th data-element="td-hidden" class="table-cell hidden" >Дата включення до реєстру та гіперпосилання</th>
+        <th data-element="td-hidden"class="table-cell hidden">Статус роботи</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>ОПЕРАЦІЙНА КАСА №1 ТОВАРИСТВА З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ "ЕКСПРЕС КАРЕНСИ ЕКСЧЕНДЖ ГРУП"</td>
+        <td>08324, Україна, Київська область, Бориспільський район, село Гора, вулиця Бориспіль-7, пасажирський термінал "D"</td>
+        <td data-element="td-hidden_xs">Робочі дні: Понеділок, вівторок, середа, п'ятниця, субота, неділя (без вихідних).                                                                                                 
+            Час роботи: 08:00-08:00 (цілодобово)                                    
+            Години перерви: 07:45-08:00; 12:00-12:30; 16:00-16:30; 20:00-20:30; 23:45-00:00</td>
+        <td data-element="td-hidden_sm">Торгівля валютними цінностями</td>
+        <td data-element="td-hidden" class="hidden">-</td>
+        <td data-element="td-hidden" class="hidden">ПІП: Бабинін Дмитро Олексійович                 
+            Посада: Заступник директора з правових та фінансових питань</td>
+        <td data-element="td-hidden" class="hidden">Телефон: +38 (096) 770 23 58  Режим роботи: 09:00-18:00</td>
+        <td data-element="td-hidden" class="hidden">Електронна скринька: expresskeg@gmail.com   
+            Поштова адреса: 08325, Україна, Київська область, село Щасливе, вулиця Фестивальна, будинок 19</td>
+        <td data-element="td-hidden" class="hidden">Телефон: +38 (096) 770 23 58</td>
+        <td data-element="td-hidden" class="hidden">18.03.2021</td>
+        <td data-element="td-hidden" class="green-cell hidden">-</td>
+        <td data-element="td-hidden" class="hidden">Працює/Закрито</td>
+    </tr>
+</table>
+</div>
+<button class="table-button" data-element="table-button">Open full table</button>
+</div>
+
+
+<div class="branches-container" data-element="currency-branches-container"> 
+    <h2 class="table-caption">ПТКС (ВАЛЮТОМАТИ) <span class="table-caption_gray">ПІДПРИЄМСТВА</span></h2>
+    <div class="table-container" data-element="currency-table-container">
+    <table data-element="currency-branches-table" class="branches__table">
+        <tr>
+            <th class="table-cell ">№</th>
+            <th class="table-cell">Найменування</th>
+            <th class="table-cell">Місцезнаходження</th>
+            <th class="table-cell work-hours" data-element="td-hidden_xs">Режим роботи</th>
+            <th class="table-cell" data-element="td-hidden_sm">Перелік фінансовіх послуг</th>
+            <th data-element="td-hidden" class="table-cell hidden">Перелік платіжних послуг</th>
+            <th data-element="td-hidden" class="table-cell hidden">Керівник підрозділу</th>
+            <th data-element="td-hidden" class="table-cell hidden">Номер телефону для звернень і режим його роботи</th>
+            <th data-element="td-hidden" class="table-cell hidden">Адреса електронної скриньки та поштової адреси для листування з підрозділом</th>
+            <th data-element="td-hidden" class="table-cell hidden">Дата закриття та контактна інформація для звернень</th>
+            <th data-element="td-hidden"class="table-cell hidden">Дата відкриття</th>
+            <th data-element="td-hidden" class="table-cell hidden" >Дата включення до реєстру та гіперпосилання</th>
+            <th data-element="td-hidden"class="table-cell hidden">Статус роботи</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>ОПЕРАЦІЙНА КАСА №1 ТОВАРИСТВА З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ "ЕКСПРЕС КАРЕНСИ ЕКСЧЕНДЖ ГРУП"</td>
+            <td>08324, Україна, Київська область, Бориспільський район, село Гора, вулиця Бориспіль-7, пасажирський термінал "D"</td>
+            <td data-element="td-hidden_xs">Робочі дні: Понеділок, вівторок, середа, п'ятниця, субота, неділя (без вихідних).                                                                                                 
+                Час роботи: 08:00-08:00 (цілодобово)                                    
+                Години перерви: 07:45-08:00; 12:00-12:30; 16:00-16:30; 20:00-20:30; 23:45-00:00</td>
+            <td data-element="td-hidden_sm">Торгівля валютними цінностями</td>
+            <td data-element="td-hidden" class="hidden">-</td>
+            <td data-element="td-hidden" class="hidden">ПІП: Бабинін Дмитро Олексійович                 
+                Посада: Заступник директора з правових та фінансових питань</td>
+            <td data-element="td-hidden" class="hidden">Телефон: +38 (096) 770 23 58  Режим роботи: 09:00-18:00</td>
+            <td data-element="td-hidden" class="hidden">Електронна скринька: expresskeg@gmail.com   
+                Поштова адреса: 08325, Україна, Київська область, село Щасливе, вулиця Фестивальна, будинок 19</td>
+            <td data-element="td-hidden" class="hidden">Телефон: +38 (096) 770 23 58</td>
+            <td data-element="td-hidden" class="hidden">18.03.2021</td>
+            <td data-element="td-hidden" class="green-cell hidden">-</td>
+            <td data-element="td-hidden" class="hidden">Працює/Закрито</td>
+        </tr>
+    </table>
+    </div>
+    <button class="table-button" data-element="currency-table-button">Open full table</button>
+    </div>
+    </div>
+<script src="./branches.js"></script>

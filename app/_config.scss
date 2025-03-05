@@ -1,0 +1,87 @@
+// TEXT SECTION
+
+$fontsize: 16px; // Body Font Size
+$textcolor: #333; // Text Color
+$lineheight: 1.65; // Document Line Height
+$userfont: GTWalsheimPro, sans-serif; // User Font Family
+
+// COLOR SECTION
+
+$accent: #ef7c00;
+$tangerine: #ef7c00;
+$cherry: #BB0000;
+$green: rgb(0, 211, 0);
+$aluminum: #a5a5a5;
+$whisper: #e5e5e5;
+$gray: #777777;
+$gunmetal: #2d363c;
+$snow: #ffffff;
+$spindle: #bfc9d3;
+$smoke: #f4f4f4;
+$iron: #cbcdce;
+$shark: #30363e;
+$granite: #2f353d;
+$silver: #c4c4c4;
+$darkgray: #838383;
+// IMPORT SECTION
+
+@import "../node_modules/bootstrap/scss/bootstrap-reboot.scss"; // Bootstrap Reboot collection
+@import "../node_modules/bootstrap/scss/mixins/_breakpoints.scss"; // Bootstrap Breakpoint
+
+// FONTS LOAD SECTION
+
+@mixin font($fname, $fstyle, $fweight, $furl) {
+  @font-face {
+    font-family: $fname;
+    font-style: $fstyle;
+    font-weight: $fweight;
+    src: url($furl) format("woff2");
+  }
+}
+
+@include font(
+  "GTWalsheimPro",
+  normal,
+  400,
+  "./public/fonts/GTWalsheimPro-Regular.woff2"
+);
+@include font(
+  "GTWalsheimPro",
+  normal,
+  500,
+  "./public/fonts/GTWalsheimPro-Medium.woff2"
+);
+
+// GENERAL CSS SETTINGS
+
+::placeholder {
+  color: #666;
+}
+
+::selection {
+  background-color: $accent;
+  color: #fff;
+}
+
+input,
+textarea {
+  outline: none;
+
+  &:focus:required:invalid {
+    border-color: red;
+  }
+
+  &:required:valid {
+    border-color: green;
+  }
+}
+
+body {
+  font-family: $userfont;
+  font-size: $fontsize;
+  line-height: $lineheight;
+  color: $textcolor;
+  min-width: 320px;
+  position: relative;
+  overflow-x: hidden;
+}

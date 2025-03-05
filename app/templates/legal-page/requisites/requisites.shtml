@@ -1,0 +1,53 @@
+<dl class="contact-info">
+  <dt class="info__label">Найменування</dt>
+  <dd class="contact-info__text">
+    Товариство з обмеженою відповідальністю <br />
+    “Експрес Каренси Ексчендж Груп”
+  </dd>
+  <dt class="info__label">Місцезнаходження</dt>
+  <dd class="contact-info__text">
+    08325, Україна, Київська область, Бориспільський район, <br />
+    село Щасливе, вулиця Фестивальна, будинок 19, поверх 4
+  </dd>
+  <dt class="info__label">Графік роботи</dt>
+  <dd class="contact-info__text">
+    09:00-18.00 з понеділка по п'ятницю, перерва <br />
+    13:00-14:00, субота-неділя вихідний.
+  </dd>
+  <dt class="info__label">Код за ЄДРПОУ</dt>
+  <dd class="contact-info__text">43010876</dd>
+
+  <dt class="info__label">Телефон</dt>
+  
+  <dd class="contact-info__text contact-info__text_orange">
+     <a
+    href="tel:+38 (096) 770 23 58"
+    class="contact-info__text contact-info__text_orange">
+    +38 (096) 770 23 58
+  </a>
+  </dd>
+
+  <dt class="info__label">E-mail</dt>
+  <dd class="contact-info__text contact-info__text_orange">
+    <a
+    href="mailto:expresskeg@gmail.com"
+    class="contact-info__text contact-info__text_orange"
+    >expresskeg@gmail.com</a>
+  </dd>
+  
+  <dt class="info__label">Приймання скарг</dt>
+  <dd class="contact-info__text contact-info__text_orange">
+    <a
+    href="mailto:expresskeg@gmail.com"
+    class="contact-info__text contact-info__text_orange"
+    >expresskeg@gmail.com</a>
+  </dd>
+  
+  <dt class="info__label"></dt>
+    Адреса, за якою приймаються скарги споживачів фінансових послуг
+  </dt>
+  <dd class="contact-info__text">
+    08325, Україна, Київська область, Бориспільський район, <br />
+    село Щасливе, вулиця Фестивальна, будинок 19, поверх 4
+  </dd>
+</dl>

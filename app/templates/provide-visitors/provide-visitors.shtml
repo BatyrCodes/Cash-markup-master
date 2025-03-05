@@ -1,0 +1,24 @@
+<!--#include virtual="../header/header.shtml" -->
+
+<section class="visitors-container">
+    <div class="visitors-container__change_money">
+        <!--#set var="main-black-heading" value="Provide visitors" -->
+        <!--#set var="main-gray-heading" value="with convenient and fast currency exchange!" -->
+        <!--#include virtual="../heading/heading.shtml" -->
+        <p class="visitors-container__subtitle">
+            ACEs and cash registers occupy 1-4 m2, they can be installed in almost any establishment where there is a
+            need to exchange currency or make payments.
+        </p>
+        <ul class="visitors-container__general-icon">
+            <li class="visitors-container__icon-subtitle">Hotels</li>
+            <li class="visitors-container__icon-subtitle">Stations</li>
+            <li class="visitors-container__icon-subtitle">Airports</li>
+            <li class="visitors-container__icon-subtitle">Mall</li>
+            <li class="visitors-container__icon-subtitle">Supermarkets</li>
+            <li class="visitors-container__icon-subtitle">Restaurants</li>
+            <li class="visitors-container__icon-subtitle">Night clubs</li>
+            <li class="visitors-container__icon-subtitle">Residential complexes</li>
+        </ul>
+    </div>
+    <img class="visitors-container__img" src="../../public/images/Two-img-money-aouto.svg" alt="">
+</section>

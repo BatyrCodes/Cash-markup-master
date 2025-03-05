@@ -1,0 +1,66 @@
+<!--#include virtual="../header/header.shtml" -->
+<footer class="page_footer">
+  <div class="page_footer_container">
+    <div class="container_info_company">
+      <div class="address_company">
+        <p class="address_prag">Адрес</p>
+        <h1 class="address_title">Вулиця Фестивальна, будинок 19, 4 поверх, село Щасливе, Бориспільський район, Київська
+          область, 08325</h1>
+      </div>
+      <div class="phone_company">
+        <p class="address_prag">Телефон</p>
+        <a class="address_title" href="tel:+430432143241">+38 (096) 770 23 58</a>
+      </div>
+      <div class="mail_company">
+        <p class="address_prag">Почта</p>
+        <a class="address_title" href="mailto:">info@ecexgroup.com.ua</a>
+      </div>
+      <p class="text-category">*В тому числі для приймання повідомлення споживачів та інших осіб про належність особи до
+        захищеної категорії</p>
+      <img class="logo_img" src="../../public/images/footer-logo.svg" alt="logo" />
+    </div>
+
+    <div class="container_info_company_set">
+      <div class="container_info">
+        <div class="container_info_content">
+          <ul class="first_info_list">
+            <li class="fisrt_info_list_item">
+              <a href="#" class="fisrt_info_list_item_link">Главная</a>
+            </li>
+            <li class="fisrt_info_list_item">
+              <a href="#" class="fisrt_info_list_item_link">Контакты</a>
+            </li>
+            <li class="fisrt_info_list_item">
+              <a href="#" class="fisrt_info_list_item_link">Юридическая информация</a>
+            </li>
+          </ul>
+        </div>
+        <div class="icon_set_mesage">
+          <div class="linkeding_set icon_set_mesage">
+            <img class="icon_set_icon" src="../../public/images/linkedin.png" alt="" />
+          </div>
+          <div class="instagram_set icon_set_mesage">
+            <img class="icon_set_icon" src="../../public/images/instagram.png" alt="" />
+          </div>
+          <div class="facebook_set icon_set_mesage">
+            <img class="icon_set_icon" src="../../public/images/facebook.png" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="registir_company">
+        <div class="privat">
+          <p class="privat_chex add-style-right">Політика конфіденційності
+          </p>
+          <p class="privat_chex">Умови використання</p>
+        </div>
+        <div>
+          <p class="privat_chex chex-prag">
+            © 2022 CASH. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="../../app.min.js"></script>
+</body>

@@ -1,0 +1,99 @@
+@import '../../config';
+
+.wrapper_container_cash {
+    background-color: $spindle ;
+    display: flex;
+    border-radius: 0px 0px 20px 20px;
+    
+}
+
+.cash_wrapper {
+    padding: 60px 0px 231px 80px;
+    width: 45%;
+}
+
+.cash_subtitle {
+    font-size: 20px;
+    line-height: 23px;
+    margin: 0;
+    color: $gray;
+    margin-top: 25px;
+    margin-bottom: 60px;
+    width: 62%;
+}
+
+.cash_list {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+.cash_list_item_icon:nth-child(1),
+.cash_list_item_icon:nth-child(2),
+.cash_list_item_icon:nth-child(3) {
+    width: 65px;
+    height: 65px;
+    border: 1px solid $snow;
+    border-radius: 100%;
+    display: inline-block;
+    background-color: $spindle ;
+    position: relative;
+
+    &::before {
+        position: absolute;
+        transform: translate(-50%, -50%);
+        top: 50%;
+        left: 50%;
+        widows: 24px;
+        height: 24px;
+    }
+}
+
+.cash_list_item_icon:nth-child(3) {
+    border: 1px solid $gunmetal;
+    right: 30px;
+    z-index: 2;
+}
+
+.cash_list_item_icon:nth-child(2) {
+    right: 15px;
+    z-index: 2;
+}
+$icons: "../../public/images/credit_card_white_cash.svg""../../public/images/phone_white_cash.svg""../../public/images/cash_change_money.svg";
+
+@for $i from 1 through 3 {
+    .cash_list_item_icon:nth-child(#{$i})::before {
+    content: url(nth($icons, $i));
+  }
+}
+.cash_exchange {
+    width: 55%;
+    height: auto;
+}
+
+@include media-breakpoint-down(lg) {
+    .wrapper_container_cash {
+        flex-direction: column;
+    }
+    .cash_wrapper {
+        padding: 60px 0px 40px 80px;
+        width: 100%;
+    }
+    .cash_subtitle {
+       width: 80%;
+    }
+    .cash_exchange {
+        width: 100%;
+    }
+}
+@include media-breakpoint-down(sm) {
+    .cash_wrapper {
+        padding: 60px 20px 40px 20px;
+        width: 100%;
+    }
+    .cash_subtitle {
+       width: 100%;
+    }
+}

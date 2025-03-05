@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/app.min.css" />
+  </head>
+  <body>
+    <header
+      style="position: relative; z-index: 3"
+      class="page_header main-header"
+    >
+      <div class="page_header_container">
+        <div class="header__burger" data-element="burger">
+          <span data-element="burger"></span>
+        </div>
+        <div class="logo">
+          <img
+            class="img__logo"
+            src="../../public/images/footer-logo.svg"
+            alt=""
+          />
+        </div>
+        <nav class="nav">
+          <ul class="nav_list" data-element="nav-list">
+            <li class="nav_list_item">
+              <a href="#" class="nav_list_item_link" data-element="nav-link"
+                >Главная</a
+              >
+            </li>
+
+            <li class="nav_list_item">
+              <a href="#" class="nav_list_item_link" data-element="nav-link"
+                >Контакты</a
+              >
+            </li>
+
+            <li class="nav_list_item">
+              <a href="#" class="nav_list_item_link" data-element="nav-link"
+                >Юридическая информация</a
+              >
+            </li>
+          </ul>
+          <div class="flag_uk_rus activ_rus" data-element="language-block">
+            <span class="language" data-element="lang">UA</span> 
+            <ul class="lang hidden" data-element="language-list">
+              <li class="lang-button language" id="en_US" data-lang="en_US">EN</li>
+              <li class="lang-button language" id="uk" data-lang="uk">UA</li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+  </body>
+</html>
+
+<script src="./header.js"></script>

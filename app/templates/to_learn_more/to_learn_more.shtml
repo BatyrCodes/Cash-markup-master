@@ -1,0 +1,13 @@
+<!--#include virtual="../header/header.shtml" -->
+<section class="wrapper_page_section">
+    <div class="wrapper_page_section__container">
+        <div class="wrapper_section_container">
+            <h1 class="title">Валютомат</h1>
+            <p class="subtitle">Автоматизированный платежный терминал <br> для быстрого обмена валют в 2 клика.</p>
+            <a href="#" class="to_learn_more_click_me">Узнать больше</a>
+        </div>
+    </div>
+    <div class="page_section_img">
+        <img class="money_auto" src="../../public/images/aoutomat-money.svg" alt="">
+    </div>
+</section>

@@ -1,0 +1,85 @@
+@import "../../../config";
+
+.item__label::after {
+  content: "";
+  background-image: url("./public/images/gray-arrow.svg");
+  background-position: center;
+  min-width: 16px;
+  height: 16px;
+  margin-left: 10px;
+}
+
+.info__link_active::after {
+  content: "";
+  background-image: url("./public/images/orange-arrow.svg");
+  background-position: center;
+  min-width: 16px;
+  height: 16px;
+  margin-left: 10px;
+}
+
+.search__list {
+  max-width: 285px;
+  position: sticky;
+  top: 10%;
+  background-color: $smoke;
+  border-radius: 20px;
+  padding: 21px 18px 21px 25px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+.search__item {
+  list-style: none;
+  margin-bottom: 24px;
+  font-size: 14px;
+  line-height: 20px;
+  color: $granite;
+  cursor: pointer;
+
+  a {
+    color: $granite;
+  }
+
+  &:last-of-type {
+    margin-bottom: 0;
+  }
+}
+
+.info__link_active {
+  color: $accent;
+}
+
+.info__link {
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+
+  p {
+    margin-right: 5px;
+    margin-bottom: 0;
+  }
+
+  &:hover {
+    color: $granite;
+  }
+}
+
+.info__link_active:hover {
+  color: $accent;
+}
+
+@include media-breakpoint-down(lg) {
+  .item__label {
+    font-size: 16px;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .search__list {
+    max-width: none;
+    width: 100%;
+  }
+}

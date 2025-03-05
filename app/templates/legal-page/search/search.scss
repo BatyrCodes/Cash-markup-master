@@ -1,0 +1,144 @@
+@import "../../../config";
+
+.calculator__heading {
+  font-size: 30px;
+  line-height: 34px;
+  color: $granite;
+}
+
+.label__search {
+	display: none;
+	color: $cherry;
+	font-size: 16px;
+}
+
+.info__input {
+	background-color: $whisper;
+	border: none;
+	border-radius: 10px;
+	box-sizing: border-box;
+	font-size: 20px;
+	color: $darkgray;
+
+	&_not-valid {
+		border: 2px solid $cherry;
+
+		& + .label__search {
+			display: block;
+		}
+	}
+}
+
+.search-button__text {
+  font-size: 14px;
+  margin: 0;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+// .info-search__block {
+//   margin-top: 100px;
+// }
+
+.info__search {
+  width: 100%;
+  min-height: 60px;
+  padding: 20px 0xp 20px 58px;
+  outline: none;
+}
+
+.search-form {
+  position: relative;
+  margin-top: 25px;
+}
+
+.search-icon {
+  background-image: url("./public/images/search.svg");
+  background-position: center;
+  background-size: cover;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 20px;
+  left: 26px;
+  cursor: pointer;
+}
+
+.search-button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: $accent;
+  border-radius: 7px;
+  border: none;
+
+  color: $snow;
+  display: flex;
+  align-items: center;
+  padding: 17px 18px 17px 22px;
+  cursor: pointer;
+}
+
+.arrow-icon {
+  margin-left: 78px;
+  width: 16px;
+  height: 16px;
+  background-position: center;
+  background-image: url("./public/images/white-arrow.png");
+}
+
+@include media-breakpoint-down(lg) {
+  .search-button {
+    padding: 17px 13px;
+  }
+
+  .arrow-icon {
+    margin-left: 48px;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .arrow-icon {
+    margin: 0 auto;
+  }
+
+  .search-button__text {
+    display: none;
+  }
+
+  .calculator__heading {
+    font-size: 25px;
+  }
+
+//   .info-search__block {
+//     margin-top: 50px;
+//   }
+
+  .info__input {
+    font-size: 18px;
+
+    &::placeholder {
+      font-size: 18px;
+    }
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .search-icon {
+    display: none;
+  }
+
+  .info__input {
+    padding-left: 10px;
+  }
+
+//   .info-search__block {
+//     margin-top: 35px;
+//   }
+
+  .info__search::placeholder {
+    font-size: 13px;
+  }
+}

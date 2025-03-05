@@ -1,0 +1,21 @@
+<!--#include virtual="../header/header.shtml" -->
+<section class="page_container_cash">
+    <!--#set var="main-black-heading" value="Решения Cash" -->
+    <!--#set var="main-gray-heading" value="доступны по всей Украине!" -->
+    <!--#include virtual="../heading/heading.shtml" -->
+    <div class="page_container_cash__wrapper">
+        <div class="group_subtitle_and_input">
+            <span class="cash__wrapper__subtitle">Карта</span>
+            <input class="checbox_in" type="checkbox">
+            <span class="cash__wrapper__subtitle">Список</span>
+        </div>
+        <label class="wrapper_in_btn">
+            <input type="text" placeholder="Название улицы" class="form_input">
+            <button class="serch_btn">Найти</button>
+        </label>
+
+        <button class="location"></button>
+
+    </div>
+    <img class="card_location" src="../../public/images/cardlocation.svg" alt="">
+</section>

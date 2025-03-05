@@ -1,0 +1,230 @@
+@import "../../config";
+
+.slider-container {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.slider-track {
+  width: 90%;
+  overflow: hidden;
+  display: flex;
+  max-width: 992px;
+  transition: all 0.2s;
+}
+
+.slider-item {
+  min-width: 22.5%;
+  transition: all 0.2s;
+}
+
+.slider-arrow {
+  width: 5%;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid $snow;
+  backdrop-filter: blur(5px);
+  background-size: 16px;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 80px;
+  height: 80px;
+  border-radius: 100%;
+}
+
+.slider-next {
+  background-image: url("./public/images/right_slide_card_hotel.svg");
+}
+
+.slider-prev {
+  margin-right: 22px;
+  background-image: url("./public/images/left_slide_card_hotel.svg");
+}
+
+.page_content_section {
+  width: 100%;
+  background-color: $whisper;
+  padding: 100px 80px;
+}
+
+.content_section__title {
+  width: 50%;
+  padding-bottom: 60px;
+}
+
+.content_section__card_hotels {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.card_hotels__left_slide {
+  background-color: $iron;
+  border: solid $iron;
+  width: 80px;
+  height: 80px;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card_hotels {
+  background-color: $iron;
+  margin-right: 25px;
+  padding-bottom: 16px;
+}
+
+.airlans_kiev {
+  padding-bottom: 19px;
+  width: 100%;
+  height: auto;
+}
+
+.wrapper__items {
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+.card_hotels__left_slide {
+  position: absolute;
+  top: 200px;
+}
+
+.titles {
+  font-size: 24px;
+  line-height: 30px;
+  color: $granite;
+  margin: 0;
+  padding-bottom: 30px;
+}
+
+.place-type {
+  display: flex;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid $silver;
+}
+
+.airport::before {
+  content: "";
+  background-image: url("./public/images/airplanes_orang.svg");
+  background-repeat: no-repeat;
+  width: 18px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.place-type-label {
+  margin: 0;
+  font-size: 20px;
+  line-height: 23px;
+  color: $granite;
+}
+
+.hotel::before {
+  content: "";
+  background-image: url("./public/images/hotel_orang.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 18px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.subtitle_local {
+  font-size: 14px;
+  line-height: 20px;
+  color: $gray;
+  margin-top: 15px;
+  margin-bottom: 0;
+}
+
+@include media-breakpoint-down(xl) {
+  .slider-item {
+    min-width: 31%;
+  }
+  .page_content_section {
+    padding: 100px 40px;
+  }
+
+  .slider-arrow {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  .page_content_section {
+    padding: 50px 20px;
+  }
+  .content_section__title {
+    width: 70%;
+  }
+
+  .card_hotels {
+    max-width: 240px;
+  }
+  .slider-next {
+    margin-left: 10px;
+  }
+
+  .slider-prev {
+    margin-right: 16px;
+  }
+  .slider-arrow {
+    background-size: 16px;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .slider-item {
+    min-width: 48%;
+  }
+
+  .content_section__title {
+    width: 80%;
+  }
+  .page_content_section {
+    padding: 50px 10px;
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .slider-item {
+    min-width: 100%;
+    margin-right: 0;
+  }
+
+  .slider-next {
+    margin-left: 10px;
+  }
+
+  .slider-prev {
+    margin-right: 10px;
+  }
+
+  .slider-arrow {
+    width: 50px;
+    height: 50px;
+  }
+
+  .slider-track {
+    max-width: 200px;
+  }
+
+  .content_section__title {
+    width: 100%;
+    text-align: center;
+    padding: 0 10px 60px 10px;
+  }
+
+  .content_section__title > .section-heading {
+    font-size: 25px;
+  }
+  .page_content_section {
+    padding: 50px 0px;
+  }
+}

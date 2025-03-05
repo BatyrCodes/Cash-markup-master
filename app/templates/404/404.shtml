@@ -1,0 +1,20 @@
+<!--#include virtual="../header/header.shtml" -->
+
+<p class="padding">Главная/<span class="orange_padding">404</span></p>
+
+<h1 class="text_404">
+  Код ошибки:404<br /><span class="text_405">Страница не найдена</span>
+</h1>
+<p class="text_406">
+  Неправильна набран адрес или такой <br />страницы не существует.
+</p>
+
+<a class="gobackbutton" href="main-page"> вернуться назад </a>
+
+<img
+  class="right_arrow"
+  src="../../public/images/right_arrow.png"
+  art="Проблема с картинкой"
+/>
+
+<!--#include virtual="../footer/footer.shtml" -->

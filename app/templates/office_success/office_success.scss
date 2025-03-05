@@ -1,0 +1,150 @@
+@import '../../config';
+
+.section_office_success {
+    padding: 40px 80px;
+    position: relative;
+}
+
+.license_wrapper__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-bottom: 1px solid $silver;
+}
+
+.license_wrapper__list_item {
+    font-size: 16px;
+    line-height: 20px;
+    color: $gunmetal;
+    display: flex;
+    max-width: 280px;
+    margin-bottom: 40px;
+}
+
+$icons: "../../public/images/Group_orange1.svg""../../public/images/Group_orange2.svg""../../public/images/Group_orange3.svg""../../public/images/Group_orange4.svg";
+
+@for $i from 1 through 4 {
+    .license_wrapper__list_item:nth-child(#{$i})::before {
+        content: '';
+        display: block;
+        background-image: url(nth($icons, $i));
+        background-repeat: no-repeat;
+        width: 24px;
+        height: 24px;
+        padding-right: 40px;
+    }
+}
+
+.section_office_success .section-heading {
+    margin-top: 120px;
+    text-align: center;
+}
+
+.success_wrapper__subtitle {
+    padding-top: 10px;
+    margin: 0;
+    max-width: 588px;
+    font-size: 20px;
+    line-height: 23px;
+    text-align: center;
+    color: $gray;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+
+.black_img {
+    width: 100%;
+    padding: 0px 100px 0px 100px;
+}
+
+.success_wrapper__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.success_wrapper__list__item {
+    width: 16.6%;
+    height: 250px;
+    margin-bottom: 20px;
+    border: 1px solid $silver;
+    border-radius: 22px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    line-height: 20px;
+    text-align: center;
+    color: $gunmetal;
+    padding: 20px;
+}
+
+$icons: "../../public/images/currency_exchange_black1.svg""../../public/images/phone_iphone_black2.svg""../../public/images/credit_card_black3.svg"
+    "../../public/images/roofing_black4.svg";
+
+@for $i from 1 through 4 {
+    .success_wrapper__list__item:nth-child(#{$i})::after {
+        content: url(nth($icons, $i));
+        position: absolute;
+        top: 30%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.success_wrapper__list__item:nth-child(1)::before,
+.success_wrapper__list__item:nth-child(2)::before,
+.success_wrapper__list__item:nth-child(3)::before {
+    position: absolute;
+    content: '';
+    left: 100%;
+    width: 68.5%;
+    height: 1px;
+    background: $silver;
+}
+
+.img_change_cassa_money {
+    width: 100%;
+    margin-top: 40px;
+}
+
+@include media-breakpoint-down(lg) {
+
+    .success_wrapper__list__item:nth-child(1)::before,
+    .success_wrapper__list__item:nth-child(2)::before,
+    .success_wrapper__list__item:nth-child(3)::before {
+        display: none;
+    }
+
+    .success_wrapper__list__item {
+        width: 200px;
+    }
+
+    .black_img {
+        display: none;
+    }
+
+    .section_office_success {
+        padding: 20px;
+    }
+}
+
+@include media-breakpoint-down(md) {}
+
+@include media-breakpoint-down(sm) {
+    .license_wrapper__list_item {
+        width: 100%;
+    }
+
+    .success_wrapper__list__item {
+        margin: 0 auto;
+        margin-bottom: 20px;
+    }
+}

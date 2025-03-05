@@ -1,0 +1,14 @@
+.docs__item {
+  position: relative;
+}
+.plus {
+  width: 48px;
+  height: 48px;
+  background-image: url(../../../public/images/plus.png);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.plus_active {
+  background-image: url(../../../public/images/Line.png);
+}

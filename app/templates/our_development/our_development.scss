@@ -1,0 +1,120 @@
+@import '../../config';
+
+.page_content {
+    padding: 80px;
+}
+
+.content__title {
+    max-width: 48%;
+}
+
+.content__subtitle {
+    font-size: 20px;
+    line-height: 23px;
+    color: $gray;
+    margin: 0;
+    margin-top: 25px;
+    padding-bottom: 60px;
+}
+
+.wrapper__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 14.5% 30% 14.5% 14.5%;
+    grid-template-rows: repeat(1, 1fr);
+    grid-column-gap: 8.8%;
+}
+
+.wrapper__list_item {
+    font-size: 16px;
+    line-height: 20px;
+    color: $gray;
+    padding-top: 20px;
+
+    &::before {
+        padding-bottom: 20px;
+        display: block;
+    }
+}
+
+
+.wrapper__list_item_title {
+    display: block;
+    font-size: 24px;
+    line-height: 32px;
+    color: $granite;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+$icons: "../../public/images/orang_icon1.svg""../../public/images/orang_icon2.svg""../../public/images/orang_icon3.svg""../../public/images/orang_icon4.svg";
+
+@for $i from 1 through 4 {
+    .wrapper__list_item:nth-child(#{$i})::before {
+        content: url(nth($icons, $i));
+    }
+}
+
+.wrapper__list_item:nth-child(1):before {
+    border-bottom: 1px solid $silver;
+    margin-bottom: 20px;
+    max-width: 183px;
+}
+
+.wrapper__list_item:nth-child(2):before {
+    border-bottom: 1px solid $silver;
+    padding-top: 8px;
+    max-width: 383px;
+}
+
+.wrapper__list_item:nth-child(3):before {
+    border-bottom: 1px solid $silver;
+    margin-bottom: 20px;
+    max-width: 183px;
+}
+
+.wrapper__list_item:nth-child(4):before {
+    border-bottom: 1px solid $silver;
+    margin-bottom: 20px;
+    max-width: 183px;
+}
+
+@include media-breakpoint-down(lg) {
+    .content__title {
+        max-width: 80%;
+    }
+
+    .wrapper__list {
+        grid-template-columns: repeat(3, 1fr);
+        grid-column-gap: 5%;
+    }
+}
+
+@include media-breakpoint-down(md) {
+    .page_content {
+        padding: 80px 20px;
+    }
+
+    .content__title {
+        max-width: 80%;
+    }
+
+    .wrapper__list {
+        grid-template-columns: repeat(2, 1fr);
+        grid-column-gap: 5%;
+    }
+}
+
+@include media-breakpoint-down(sm) {
+    .content__title {
+        max-width: 100%;
+    }
+
+    .wrapper__list {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+
+}

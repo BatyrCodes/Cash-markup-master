@@ -1,0 +1,297 @@
+@import "../../config";
+
+.wrapper_first_content {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background-color: $whisper;
+  padding: 80px 80px 0px;
+  border-radius: 0px 0px 20px 20px;
+}
+
+.section__title {
+  width: 45%;
+  max-width: 588px;
+}
+
+.personal_consultation_info {
+  margin-bottom: 100px;
+  max-width: 488px;
+  width: 39%;
+}
+
+.info__person_name {
+  width: 100%;
+  padding-bottom: 40px;
+}
+
+.person_name {
+  padding-left: 24px;
+  width: 100%;
+  height: 60px;
+  background-color: $iron;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  margin-bottom: 40px;
+
+  &.active{
+    margin-bottom: 5px;
+  }
+}
+
+.person_name:focus {
+  border: 1.5px solid $accent;
+}
+
+.person_name::placeholder {
+  font-size: 16px;
+  color: $aluminum;
+}
+
+.person_nomber_phone {
+  width: 100%;
+  margin-bottom: 40px;
+  position: relative;
+
+  &.active{
+    margin-bottom: 20px;
+  }
+}
+
+.warning{
+  color: $cherry;
+  font-size: 13px;
+}
+.checkbox-container .not-checked{
+  border: 1px solid $cherry;
+}
+.info_phone {
+  position: relative;
+  width: 100%;
+  height: 60px;
+  background-color: $iron;
+  border: none;
+  border-radius: 10px;
+  padding-left: 140px;
+  padding-top: 20px;
+  font-size: 20px;
+}
+
+.info_phone::placeholder {
+  position: absolute;
+  font-size: 16px;
+}
+
+.name-phone__phone {
+  position: absolute;
+  margin-left: 25px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #565757;
+  margin-top: 7px;
+  z-index: 2;
+}
+
+.info_phone:focus {
+  border: 1.5px solid $accent;
+}
+
+.activ-png::after {
+  position: absolute;
+  content: url(../../public/images/activ.png);
+  margin-top: 25px;
+  cursor: pointer;
+  width: 10px;
+  height: 10px;
+  left: 67px;
+  z-index: 1;
+}
+
+.activ-png::before {
+  position: absolute;
+  content: "+380";
+  margin-left: 88px;
+  margin-top: 33px;
+  font-size: 20px;
+  line-height: 14px;
+  color: $darkgray;
+  z-index: 1;
+}
+
+.ukraine::after {
+  content: url(../../public/images/ukraine-flag.svg);
+  width: 33px;
+  height: 20px;
+  left: 0;
+  position: absolute;
+  margin-top: 32px;
+  margin-left: 28px;
+}
+
+.subtitle_phone {
+  position: absolute;
+  font-size: 10px;
+  line-height: 14px;
+  color: $gray;
+  margin: 0;
+  padding-top: 5px;
+  padding-bottom: 21px;
+}
+
+.info_person_mail {
+  padding-bottom: 60px;
+}
+
+.email_name {
+  padding-left: 24px;
+  width: 100%;
+  height: 60px;
+  background-color: $iron;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+
+.email_name:focus {
+  border: 1.5px solid $accent;
+}
+
+.email_name::placeholder {
+  font-size: 16px;
+  color: $aluminum;
+}
+
+.context {
+  padding-left: 24px;
+  width: 100%;
+  height: 150px;
+  background-color: $iron;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 20px;
+  padding: 20px;
+  margin-bottom: 60px;
+  resize: none;
+}
+
+.context::placeholder {
+  font-size: 16px;
+  color: $aluminum;
+}
+
+.context:focus {
+  border: 1.5px solid $accent;
+}
+
+.save_checkbox {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.click {
+  display: none;
+}
+
+.fake {
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  background-color: $iron;
+  border: solid $iron;
+  border-radius: 10px;
+  position: relative;
+}
+
+.fake::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  width: 36px;
+  height: 36px;
+  background-image: url(../../public/images/checkbox.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  opacity: 0;
+  transition: 0.2s;
+}
+
+.click:checked+.fake::before {
+  opacity: 1;
+}
+
+.info_chexbox {
+  font-size: 12px;
+  line-height: 14px;
+  color: $aluminum;
+  margin: 0;
+  display: inline-block;
+  margin-left: 25px;
+  height: 36px;
+}
+
+.btn_call_me {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: $accent;
+  border: solid $accent;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+  margin-top: 25px;
+  text-transform: uppercase;
+  color: $snow;
+  padding-left: 25px;
+  position: relative;
+}
+
+.white_arrow {
+  width: 100%;
+  position: relative;
+}
+
+.white_arrow::after {
+  position: absolute;
+  content: url(../../public/images/white-arrow.png);
+  right: 0;
+  top: 50%;
+  margin-right: 22px;
+}
+
+@include media-breakpoint-down(xl) {
+  .personal_consultation_info {
+    width: 50%;
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  .wrapper_first_content {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .personal_consultation_info {
+    width: 100%;
+  }
+
+  .section__title {
+    width: 100%;
+    padding-bottom: 50px;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .wrapper_first_content {
+    padding: 40px 10px 0px 10px;
+  }
+}

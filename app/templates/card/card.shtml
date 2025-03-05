@@ -1,0 +1,8 @@
+<article class="card_hotels slider-item" data-element="item">
+  <img class="airlans_kiev" alt="kiev-airport" src="<!--#echo var="image-src" -->"/>
+  <div class="wrapper__items">
+    <h1 class="titles"><!--#echo var="card-title" --></h1>
+    <div class="place-type place-type-label <!--#echo var="place-type" --> ">Отель</div>
+    <p class="subtitle_local"><!--#echo var="city" --></p>
+  </div>
+</article>

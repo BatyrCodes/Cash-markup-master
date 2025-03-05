@@ -1,0 +1,148 @@
+<section class="information">
+  <div class="information-search__block">
+    <!--#include virtual="../search-list/search-list.shtml" -->
+  </div>
+
+  <div class="information-docs__block">
+    <div class="info__heading">
+      <h2 id="property-info" class="info__link">
+        <!--#set var="main-black-heading" value="Інформація про власність" -->
+        <!--#set var="main-gray-heading" value=" " -->
+        <!--#include virtual="../../heading/heading.shtml"" -->
+      </h2>
+    </div>
+
+    <ul class="info__list docs__list">
+      <!--#set var="info-heading" value="Інформація про юридичну особу" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+      <ul class="text-block hidden">
+        <li class="item__text">
+          <a href="#" class="item__text_link">document 1</a>
+        </li>
+        <li class="item__text">
+          <a href="#" class="item__text_link">document 2</a>
+        </li>
+        <li class="item__text">
+          <a href="#" class="item__text_link">document 3</a>
+        </li>
+        <li class="item__text">
+          <a href="#" class="item__text_link">document 4</a>
+        </li>
+      </ul>
+      <!--#set var="info-heading" value="Інформація щодо включення фінансової установи до державного реєстру фінансових установ" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+
+      <ul class="text-block hidden">
+        <li class="item__text">
+          <a href="#" class="item__text_link">document 5</a>
+        </li>
+        <li class="item__text">
+          <a href="#" class="item__text_link">document 6</a>
+        </li>
+        <li class="item__text">
+          <a href="#" class="item__text_link">document 7</a>
+        </li>
+        <li class="item__text">
+          <a href="#" class="item__text_link">document 8</a>
+        </li>
+      </ul>
+
+      <!--#set var="info-heading" value="Інформація про місцезнаходження та комунікаційні засоби юридичної особи" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+
+      <!--#set var="info-heading" value="Інформація про види фінансових послуг, що надає чи планує надавати юридична особа" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+
+      <!--#set var="info-heading" value="Права на надання відповідної фінансової послуги" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+
+      <!--#set var="info-heading" value="Відомості про керівника юридичної особи" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+    </ul>
+
+    <div class="info__heading">
+      <h2 id="accounting" class="info__link">
+        <!--#set var="main-black-heading" value=" Відомості про керівника юридичної особи" -->
+        <!--#set var="main-gray-heading" value=" " -->
+        <!--#include virtual="../../heading/heading.shtml"" -->
+      </h2>
+    </div>
+    <ul class="info__list download__list">
+      <!--#set var="docs-name" value="Звiт за 2020 рiк" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Аудиторський звiт за 2020 рiк" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Інформація про базові умови" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Відомості про власників істотної участ" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Схематичне зображення структури власності" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Ліцензія" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Правила позики" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Договір фінансового кредиту" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Споживач фінансових послуг" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Відомості про остаточних ключових участників у структурі власності" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Витяг із держ. реєстру фін. установ" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Реєстрація фінансової установи" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Права надання послуг" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+
+      <!--#set var="docs-name" value="Розпорядження про видачу ліцензії на провадження господарської діяльності з надання фінансових послуг" -->
+      <!--#include virtual="../download-items/download-items.shtml" -->
+    </ul>
+
+    <div class="info__heading">
+      <h2 id="reporting" class="info__link">
+        <!--#set var="main-black-heading" value=" Відомості" -->
+        <!--#set var="main-gray-heading" value=" " -->
+        <!--#include virtual="../../heading/heading.shtml"" -->
+      </h2>
+    </div>
+    <ul class="info__list docs__list">
+      <!--#set var="info-heading" value="Відомості про ліцензії и дозволи, видені фінансовій установі" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+
+      <!--#set var="info-heading" value="Відомості про склад наглядової ради и виконавч органу финансової учреждает" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+
+      <!--#set var="info-heading" value="Відомости про відокремлені підрозділи фінансової установлен" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+
+      <!--#set var="info-heading" value="Відомості про порушення провадження у справі про банкрутство, застосування процедури санации финансової установления" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+
+      <!--#set var="info-heading" value="Рішення про ліквідацію фінансової установления" -->
+      <!--#set var="plus-class" value="plus" -->
+      <!--#include virtual="../docs-info/docs-info.shtml" -->
+    </ul>
+
+    <div class="info__heading info__heading_no-border">
+      <h2 id="requisites" class="info__link">
+        <!--#set var="main-black-heading" value="Реквизиты" -->
+        <!--#set var="main-gray-heading" value=" " -->
+        <!--#include virtual="../../heading/heading.shtml"" -->
+      </h2>
+    </div>
+    <!--#include virtual="../requisites/requisites.shtml" -->
+  </div>
+</section>

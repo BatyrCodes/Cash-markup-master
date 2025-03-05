@@ -1,0 +1,23 @@
+<!--#include virtual="../header/header.shtml" -->
+<section class="page_section__contact">
+  <a class="contact__link" href="#">Главная /</a>
+  <a class="contact__link link__orang" href="#">Контакты</a>
+  <!--#set var="main-black-heading" value="Наши" -->
+  <!--#set var="main-gray-heading" value="контакты" -->
+  <!--#include virtual="../heading/heading.shtml" -->
+  <ul class="contact__list">
+    <li class="contact_list__item">
+      <p class="item_subtitle">Адрес</p>
+      <p class="item_title">Вулиця Фестивальна, будинок 19, 4 поверх, село Щасливе, Бориспільський район, Київська
+        область, 08325</p>
+    </li>
+    <li class="contact_list__item">
+      <p class="item_subtitle">Телефон</p>
+      <p class="item_title">+38 (096) 770 23 58</p>
+    </li>
+    <li class="contact_list__item">
+      <p class="item_subtitle">Почта</p>
+      <p class="item_title">execgroupua@gmail.com</p>
+    </li>
+  </ul>
+</section>

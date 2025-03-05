@@ -1,0 +1,271 @@
+@import "../../../config";
+
+.calculator__headling {
+  font-size: 30px;
+  line-height: 34px;
+  color: $granite;
+  font-weight: 400;
+}
+
+#select-btn-icon {
+  color: $snow;
+  font-size: 12px;
+  width: 10px;
+  height: 5px;
+}
+
+.usd-image {
+  background-image: url("./public/images/usa.png");
+}
+
+.eur-image {
+  background-image: url("./public/images/euro.png");
+}
+
+.calculator-select__block {
+  background-size: 46px;
+  background-repeat: no-repeat;
+  background-position-x: 17px;
+  background-position-y: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  background-color: $accent;
+  padding: 14px 25px 14px 18px;
+  height: 60px;
+  border-radius: 10px;
+  margin-right: 20px;
+  width: 25%;
+  cursor: pointer;
+}
+
+.calculator__inputs {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  margin-top: 20px;
+  position: relative;
+}
+
+.currency__options {
+  position: absolute;
+  top: 70px;
+  list-style: none;
+  background-color: $accent;
+  left: 0;
+  padding: 10px 18px 0px 18px;
+  z-index: 3;
+  border-radius: 10px;
+}
+.option-item {
+  display: flex;
+  width: 100%;
+  margin-bottom: 10px;
+  background-position-y: center;
+  background-size: 46px;
+  background-repeat: no-repeat;
+}
+
+.select-logo {
+  margin-right: 18px;
+  width: 46px;
+  height: 29px;
+  background-size: cover;
+  border-radius: 5px;
+  background-position: center;
+}
+
+.calculator-select__block::after {
+  content: url("./public/images/arrow-down.svg");
+  cursor: pointer;
+  right: 25px;
+  bottom: 25px;
+}
+
+.info__input {
+  background-color: $whisper;
+  border: none;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 20px;
+  color: $darkgray;
+}
+
+.calculator__select {
+  width: 70%;
+  margin-left: 82px;
+}
+
+.calculator__input {
+  width: 35%;
+  height: 60px;
+  padding: 24px 0px 24px 24px;
+  outline: none;
+}
+
+.calculator__input:focus {
+  outline: 1px solid $accent;
+}
+
+.info__input::placeholder {
+  font-size: 20px;
+  color: $darkgray;
+}
+
+.equal-sign__block {
+  width: 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.equal-sign {
+  font-size: 36px;
+  line-height: 14px;
+  color: $gray;
+  cursor: pointer;
+}
+
+.info__search {
+  width: 100%;
+  height: 60px;
+  padding: 20px 0px 20px 58px;
+  outline: none;
+}
+
+.select-head {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: -0.02em;
+  color: white;
+  margin: 0px 5px 0px 64px;
+}
+
+@include media-breakpoint-down(xl) {
+  .currency__options {
+    width: 23.5%;
+  }
+  .calculator-select__block {
+    width: 25%;
+  }
+  .calculator__input {
+    height: 60px;
+  }
+
+  .select-head {
+    font-size: 13px;
+    margin: 0px 5px 0px 54px;
+  }
+
+  .select-logo {
+    margin-right: 5px;
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  .calculator-select__block {
+    padding: 14px 10px 14px 14px;
+  }
+
+  .select-head {
+    font-size: 18px;
+    margin-left: 65px;
+    align-self: center;
+  }
+
+  .select-head_label {
+    display: none;
+  }
+
+  .option-item {
+    min-height: 40px;
+  }
+  .currency__options {
+    width: 23.5%;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .calculator__headling {
+    font-size: 25px;
+  }
+
+  .info__input .info__input::placeholder {
+    font-size: 18px;
+  }
+
+  .equal-sign__block {
+    width: 15%;
+  }
+
+  .calculator__input {
+    width: 35%;
+    padding: 18px 0px 18px 18px;
+  }
+
+  .calculator-select__block {
+    width: 15%;
+    background-position: center;
+    padding: 0;
+  }
+
+  .calculator-select__block::after {
+    content: none;
+  }
+
+  .calculator__select {
+    width: 0;
+  }
+  .select-head {
+    display: none;
+  }
+  .option-item {
+    background-position-x: center;
+    min-width: 46px;
+  }
+  .currency__options {
+    padding: 10px 0 0 0;
+    width: 14.5%;
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .currency__options {
+    width: 20%;
+  }
+  .select-btn {
+    display: none;
+  }
+
+  .calculator-select__block {
+    margin-right: 0;
+  }
+
+  #calculator__select {
+    width: 20%;
+  }
+
+  .calculator__inputs {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .calculator__input_left {
+    width: 65%;
+  }
+
+  .calculator__input_right {
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .calculator__input_left {
+    width: 60%;
+  }
+
+  .equal-sign__block {
+    justify-content: start;
+    width: 10%;
+  }
+}

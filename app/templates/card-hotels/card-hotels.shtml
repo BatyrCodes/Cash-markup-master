@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="/app.min.css" />
+  </head>
+
+  <body>
+    <section class="page_content_section">
+      <div class="content_section__title">
+        <!--#set var="main-black-heading" value="Они уже радуют клиентов" -->
+        <!--#set var="main-gray-heading" value="удобным обменом валют!" -->
+        <!--#include virtual="../heading/heading.shtml" -->
+      </div>
+
+      <div class="content_section__card_hotels">
+        <div class="slider-container" data-element="container">
+          <button
+            class="slider-arrow slider-prev"
+            data-element="prev-button"
+          ></button>
+          <div class="slider-track" data-element="track">
+            <!--#set var="image-src" value="../../public/images/kiev-airport.png" -->
+            <!--#set var="card-title" value="Киев" -->
+            <!--#set var="place-type" value="airport" -->
+            <!--#set var="city" value="г. Киев" -->
+            <!--#include virtual="../card/card.shtml" -->
+
+            <!--#set var="image-src" value="../../public/images/borispol-airport.png" -->
+            <!--#set var="card-title" value="Борисполь" -->
+            <!--#set var="place-type" value="airport" -->
+            <!--#set var="city" value="г. Киев" -->
+            <!--#include virtual="../card/card.shtml" -->
+
+            <!--#set var="image-src" value="../../public/images/hilton-kiev-hotel.png" -->
+            <!--#set var="card-title" value="Hilton Kyiv" -->
+            <!--#set var="place-type" value="hotel" -->
+            <!--#set var="city" value="г. Киев" -->
+            <!--#include virtual="../card/card.shtml" -->
+
+            <!--#set var="image-src" value="../../public/images/opera-hotel-kiev.png" -->
+            <!--#set var="card-title" value="Opera Hotel Kyiv" -->
+            <!--#set var="place-type" value="hotel" -->
+            <!--#set var="city" value="г. Киев" -->
+            <!--#include virtual="../card/card.shtml" -->
+
+            <!--#set var="image-src" value="../../public/images/hilton-kiev-hotel.png" -->
+            <!--#set var="card-title" value="Hilton Kyiv" -->
+            <!--#set var="place-type" value="hotel" -->
+            <!--#set var="city" value="г. Киев" -->
+            <!--#include virtual="../card/card.shtml" -->
+
+            <!--#set var="image-src" value="../../public/images/opera-hotel-kiev.png" -->
+            <!--#set var="card-title" value="Opera Hotel Kyiv" -->
+            <!--#set var="place-type" value="hotel" -->
+            <!--#set var="city" value="г. Киев" -->
+            <!--#include virtual="../card/card.shtml" -->
+          </div>
+
+          <button
+            class="slider-arrow slider-next"
+            data-element="next-button"
+          ></button>
+        </div>
+      </div>
+    </section>
+
+    <script src="../../app.min.js"></script>
+  </body>
+</html>

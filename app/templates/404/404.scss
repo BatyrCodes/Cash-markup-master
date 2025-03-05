@@ -1,0 +1,113 @@
+@import "../../_config";
+
+.right_arrow {
+  position: relative;
+  display: flex;
+  margin-left: auto;
+  bottom: 330px;
+  z-index: -1;
+}
+
+.padding {
+  font-size: 10px;
+  color: $gray;
+  margin-left: 42px;
+  margin-top: 10px;
+}
+
+.orange_padding {
+  font-size: 10px;
+  color: $accent;
+}
+
+.text_404 {
+  padding-left: 42px;
+  font-size: 50px;
+  color: $accent;
+  font-weight: normal;
+  background-color: $snow;
+  width: fit-content;
+}
+
+.text_405 {
+  font-size: 50px;
+  color: $granite;
+}
+
+.text_406 {
+  font-size: 20px;
+  color: $gray;
+  padding-top: 10px;
+  padding-left: 42px;
+  background-color: $snow;
+  width: fit-content;
+}
+
+.gobackbutton {
+  background-color: $snow;
+  margin-left: 42px;
+  margin-top: 20px;
+  border: 1px solid #2d363c;
+  border-radius: 10px;
+  height: 60px;
+  width: 285px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-left: 24.5px;
+  box-sizing: border-box;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  color: $gunmetal;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  &:hover {
+    color: $gunmetal;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    right: 28.5px;
+    background-image: url("../../public/images/not-found-arrow.svg");
+    width: 16px;
+    height: 15.56px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .right_arrow {
+    height: 579px;
+    width: 654.75px;
+  }
+}
+
+@media (max-width: 900px) {
+  .right_arrow {
+    height: 386px;
+    width: 436.5px;
+  }
+}
+
+@media (max-width: 600px) {
+  .right_arrow {
+    height: 193px;
+    width: 218.25px;
+    bottom: 250px;
+  }
+
+  .text_404 {
+    font-size: 30px;
+  }
+
+  .text_405 {
+    font-size: 30px;
+  }
+
+  .text_406 {
+    font-size: 10px;
+  }
+}

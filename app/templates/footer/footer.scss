@@ -1,0 +1,284 @@
+@import "../../config";
+
+.page_footer {
+  padding: 0px 80px;
+  background-color: $granite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page_footer_container {
+  width: 100%;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-top: 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.container_info_company {
+  width: 60%;
+}
+
+.address_company {
+  padding-bottom: 25px;
+}
+
+.phone_company {
+  padding-bottom: 25px;
+}
+
+.mail_company {
+  padding-bottom: 30px;
+}
+
+.address_prag {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 24px;
+  color: $gray;
+  margin: 0;
+}
+
+.address_title {
+  font-size: 26px;
+  line-height: 32px;
+  color: $snow;
+  margin: 0;
+  max-width: 550px;
+  text-decoration: none;
+}
+
+.text-category {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 24px;
+  color: $gray;
+  margin: 0;
+  max-width: 550px;
+  margin-bottom: 60px;
+}
+
+.fisrt_info_list_item_link:hover {
+  color: $snow;
+}
+
+.address_title:hover {
+  color: $snow;
+}
+
+.logo_img {
+  padding-bottom: 30px;
+}
+
+// container_info_company finish
+
+// container_info_company_set start
+.container_info_company_set {
+  width: 40%;
+}
+
+.container_info {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.first_info_list {
+  padding: 0;
+  margin: 0;
+}
+
+.container_info_content {
+  display: flex;
+}
+
+.fisrt_info_list_item {
+  padding-top: 25px;
+}
+
+.fisrt_info_list_item:first-child {
+  padding-top: 0;
+}
+
+.first_info:first-child {
+  padding-right: 27px;
+}
+
+.first_info:last-child {
+  padding-right: 10px;
+}
+
+.fisrt_info_list_item_link {
+  font-size: 14px;
+  color: $snow;
+  text-decoration: none;
+}
+
+.linkeding_set {
+  padding-bottom: 30px;
+}
+
+.instagram_set {
+  padding-bottom: 30px;
+}
+
+.icon_set_icon {
+  width: 16px;
+  height: 16px;
+}
+
+.registir_company {
+  width: 100%;
+  margin-top: 300px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.privat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.privat_chex {
+  font-size: 11px;
+  line-height: 13px;
+  color: $gray;
+  text-decoration: none;
+  margin-bottom: 1rem;
+
+  &:hover {
+    color: $gray;
+  }
+}
+
+.add-style-right {
+  margin-right: 20px;
+}
+
+// Media
+
+@include media-breakpoint-down(xl) {
+  .registir_company {
+    margin-top: 50px;
+  }
+
+  .container_info_company {
+    width: 100%;
+  }
+
+  .address_prag {
+    font-size: 12px;
+  }
+
+  .address_title {
+    font-size: 24px;
+  }
+
+  .paragraph {
+    p {
+      font-size: 10px;
+    }
+  }
+
+  .page_footer_container {
+    flex-direction: column;
+  }
+
+  .container_info_company_set {
+    width: 100%;
+  }
+
+  .logo_company {
+    width: 100%;
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .page_footer {
+    padding: 20px;
+  }
+
+  .address_prag {
+    font-size: 10px;
+  }
+
+  .address_title {
+    font-size: 20px;
+  }
+
+  .paragraph {
+    p {
+      font-size: 8px;
+    }
+  }
+
+  .page_footer_container {
+    flex-direction: column;
+    margin-top: 40px;
+  }
+
+  .container_info_company_set {
+    width: 100%;
+    padding: 0;
+  }
+
+  .first_info_list {
+    padding: 0;
+  }
+
+  .logo_company {
+    width: 100%;
+  }
+
+  .container_info {
+    display: block;
+  }
+
+  .set_message {
+    width: 100%;
+    display: inline-block;
+  }
+
+  .privat_chex {
+    font-size: 8px;
+  }
+
+  .icon_set_mesage {
+    margin-top: 10px;
+    display: inline-block;
+  }
+
+  .linkeding_set {
+    margin-right: 30px;
+  }
+
+  .instagram_set {
+    margin-right: 30px;
+  }
+
+  .privat_chex {
+    font-size: 8px;
+  }
+
+  .privat {
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .registir_company {
+    margin-top: 50px;
+  }
+
+  .mail_company {
+    padding-bottom: 60px;
+  }
+
+  .page_footer {
+    padding: 0 20px;
+  }
+}

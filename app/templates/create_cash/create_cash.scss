@@ -1,0 +1,149 @@
+@use "sass:math";
+@import "../../config";
+
+$banner-image-ratio: math.div(675, 714);
+
+@mixin image-static-metrics($width) {
+  width: $width;
+  height: $banner-image-ratio*$width;
+}
+
+.main_wrapper__container {
+  background-color: $whisper;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.container__main_wrapper {
+  padding: 60px 0px 0px 80px;
+  width: 50%;
+  margin-right: 40px;
+}
+
+.main_wrapper__subtitle {
+  min-height: 46px;
+  font-size: 20px;
+  line-height: 23px;
+  padding-bottom: 60px;
+  color: $gray;
+  margin: 0;
+  margin-top: 25px;
+}
+
+.main_wrapper__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  margin-top: 70px;
+}
+
+.main_wrapper__list__item {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  line-height: 23px;
+  width: 65px;
+  height: 65px;
+  border: 1px solid $snow;
+  border-radius: 100%;
+  background-color: $whisper;
+  transition: 0.8s;
+  color: $gunmetal;
+  cursor: pointer;
+}
+
+.main_wrapper__list__item:hover {
+  color: $accent;
+  border: 1px solid $accent;
+}
+
+.main_wrapper__list__item:nth-child(2) {
+  position: absolute;
+  margin-left: 50px;
+}
+
+.main_wrapper__list__item:nth-child(3) {
+  margin-left: 35px;
+}
+
+.main_wrapper__list__item:nth-child(4) {
+  position: absolute;
+  margin-left: 145px;
+  color: $accent;
+  border: 1px solid $accent;
+}
+
+.img_create_cash {
+  position: relative;
+  bottom: 50px;
+  padding: 0px 25px 0px 0px;
+  object-fit: contain;
+  @include image-static-metrics(700px);
+}
+
+@include media-breakpoint-down(xxl) {
+  .img_create_cash {
+    @include image-static-metrics(500px);
+  }
+}
+
+@include media-breakpoint-down(xl) {
+  .container__main_wrapper {
+    padding: 60px 20px;
+  }
+
+  .container__main_wrapper {
+    width: 75%;
+  }
+
+  .main_wrapper__subtitle {
+    width: 70%;
+  }
+
+  .img_create_cash {
+    @include image-static-metrics(500px);
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  .main_wrapper__container {
+    flex-direction: column;
+  }
+
+  .img_create_cash {
+    padding: 0px 80px;
+    width: 100%;
+    height: auto;
+  }
+
+  .container__main_wrapper {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .container__main_wrapper {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .img_create_cash {
+    padding: 0px 30px;
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .img_create_cash {
+    padding: 0px 10px;
+    margin-bottom: 20px;
+  }
+
+  .main_wrapper__subtitle {
+    width: 100%;
+  }
+}

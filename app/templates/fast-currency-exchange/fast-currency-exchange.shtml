@@ -1,0 +1,51 @@
+<section class="first__container">
+    <div class="container__change_money">
+        <!--#set var="main-black-heading" value="Advantages" -->
+        <!--#set var="main-gray-heading" value="of currency exchange" -->
+        <!--#include virtual="../heading/heading.shtml" -->
+        <p class="change_money_subtitle"></p>
+        <ul class="change_money__list">
+            <li class="change_money__item">
+                <p class="change_money__item--subtitle">Multicurrency capabilities</p>
+            </li>
+            <li class="change_money__item">
+                <p class="change_money__item--subtitle">24/7 cash acceptance and availability</p>
+            </li>
+            <li class="change_money__item">
+                <p class="change_money__item--subtitle">Multilingual user-friendly interface</p>
+            </li>
+            <li class="change_money__item">
+                <p class="change_money__item--subtitle">Exchange in 2 clicks</p>
+            </li>
+            <li class="change_money__item">
+                <p class="change_money__item--subtitle">24/7 professional customer support</p>
+            </li>
+            <li class="change_money__item">
+                <p class="change_money__item--subtitle">Occupied area 1 m2</p>
+            </li>
+        </ul>
+    </div>
+    <div class="change_money_auto">
+        <form class="img_air">
+            <img class="imgfisrt" src="../../public/images/image17.png" alt="" />
+            <div class="img_cash_money_auto">
+                <div class="label" data-element="radio-buttons-block">
+                    <input id="orange-radio" type="radio" value="orange" class="radio" name="color"
+                        data-element='color-radio' />
+                    <label for="orange-radio" class="input-label"></label>
+                    <input id="silver-radio" type="radio" value="silver" class="radio" name="color"
+                        data-element='color-radio' />
+                    <label for="silver-radio" class="input-label label_gray"></label>
+                    <input id="black-radio" type="radio" value="black" class="radio" name="color"
+                        data-element='color-radio' checked />
+                    <label for="black-radio" class="input-label label_gunmetal"></label>
+                </div>
+                <img class="img-z" src="../../public/images/black.png" alt="" data-element="automat-image">
+            </div>
+        </form>
+    </div>
+</section>
+<script src="../../app.min.js"></script>
+</body>
+
+</html>

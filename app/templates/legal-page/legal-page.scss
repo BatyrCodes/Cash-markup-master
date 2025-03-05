@@ -1,0 +1,32 @@
+@import "../../config";
+
+.container {
+  padding: 0px 80px;
+}
+
+.info__heading-container {
+  background-color: $smoke;
+  padding-bottom: 151px;
+  padding-top: 71px;
+  border-radius: 0px 0px 20px 20px;
+}
+
+@include media-breakpoint-down(md) {
+  .container {
+    padding: 0px 40px;
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .info__heading-container {
+    background-color: $smoke;
+    padding-bottom: 101px;
+    padding-top: 41px;
+  }
+  .info__heading-container {
+    padding-bottom: 51px;
+  }
+  .container {
+    padding: 0px 20px;
+  }
+}

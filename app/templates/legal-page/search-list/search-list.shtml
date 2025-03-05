@@ -1,0 +1,15 @@
+<ul class="search__list">
+  <li class="search__item item__label info__link" data-element="property-info">
+    Інформація про власність
+  </li>
+  <li class="search__item item__label info__link" data-element="accounting">
+    Звітність
+  </li>
+
+  <li class="search__item item__label info__link" data-element="reporting">
+    Відомості
+  </li>
+  <li class="search__item item__label info__link" data-element="requisites">
+    Реквізити
+  </li>
+</ul>

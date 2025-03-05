@@ -1,0 +1,182 @@
+@import "../../config";
+
+.first__container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background-color: $whisper;
+  padding: 0px 81px;
+}
+
+.container__change_money {
+  width: 50%;
+  margin: 120px 0px;
+}
+
+.change_money_subtitle {
+  max-width: 487px;
+  margin-top: 18px;
+  height: 1px;
+  background-color: $silver;
+}
+
+.change_money__list {
+  margin-top: 53px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  justify-items: center;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, max-content);
+  grid-column-gap: 50px;
+  grid-row-gap: 100px;
+}
+
+.change_money__item {
+  background-repeat: no-repeat;
+  background-size: 85px 85px;
+  background-position: 50% 50%;
+  border-radius: 50%;
+  display: block;
+  width: 150px;
+  height: 150px;
+}
+
+.change_money__item--subtitle {
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: $gray;
+  margin-top: 170px;
+}
+
+.change_money__item:nth-child(odd) {
+  background-color: $iron;
+}
+
+.change_money__item:nth-child(even) {
+  background-color: $snow;
+}
+
+$icons: "../../public/images/different-currencies.png""../../public/images/delivery.png""../../public/images/translate.png""../../public/images/exchange.png"
+  "../../public/images/help.png""../../public/images/map.png";
+
+@for $i from 1 through 6 {
+  .change_money__item:nth-child(#{$i}) {
+    background-image: url(nth($icons, $i));
+  }
+}
+
+.change_money_auto {
+  margin-top: 120px;
+  position: relative;
+}
+
+.img_cash_money_auto {
+  position: absolute;
+  z-index: 2;
+  top: 90px;
+}
+
+.imgfisrt {
+  width: 100%;
+}
+
+.img-z {
+  max-width: 568px;
+  max-height: 516px;
+  position: absolute;
+  top: 20px;
+  left: 250px;
+}
+
+.label {
+  position: absolute;
+  margin-top: 470px;
+  padding: 7px;
+  background-color: $snow;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.radio {
+  display: none;
+}
+
+.input-label {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  display: block;
+  position: relative;
+  background-color: $accent;
+
+  &::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    content: "";
+    width: 14px;
+    height: 14px;
+    background-color: $snow;
+    border-radius: 50%;
+    opacity: 0;
+    display: block;
+  }
+
+  .radio:checked+&::after {
+    opacity: 1;
+  }
+}
+
+.label_gray {
+  background-color: $whisper;
+  margin: 0px 5px;
+}
+
+.label_gunmetal {
+  background-color: $gunmetal;
+}
+
+@include media-breakpoint-down(xl) {
+  .change_money_auto {
+    display: none;
+  }
+
+  .container__change_money {
+    width: 100%;
+  }
+
+}
+
+@include media-breakpoint-down(lg) {
+  .container__change_money {
+    margin: 60px 0px;
+  }
+
+  .first__container {
+    padding: 20px;
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .change_money__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, max-content);
+  }
+
+  .change_money__item {
+    width: 110px;
+    height: 110px;
+    background-size: 60px 60px;
+  }
+
+  .change_money__item--subtitle {
+    margin-top: 120px;
+  }
+}

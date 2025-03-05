@@ -1,0 +1,28 @@
+<form class="personal_consultation_info" id="submit-form">
+    <input id="userName" placeholder="Имя" class="person_name" type="text" required name="userName">
+    <p class="warning hidden" data-element="name-warning">Warning</p>
+    <label for="userPhone" class="person_nomber_phone ukraine " data-element="phone-label">
+        <span class='name-phone__phone'>Phone</span>
+        <div class="activ-png"></div>
+        <input id="userPhone" class="info_phone" type="tel" required name="tel">
+        <p class="subtitle_phone">Пример: +380 94 344 33 44</p>
+    </label>
+    <p class="warning hidden" data-element="phone-warning">Warning</p>
+    <input id="userEmail" placeholder="Почта" type="email" class="email_name" required name="email">
+    <textarea class="context" id="userText" placeholder="Сообщение" name="message"></textarea>
+    <label class="save_checkbox " for="userChecbox">
+        <div data-element="checkbox-container">
+            <input id="userChecbox" type="checkbox" class="click">
+            <span class="fake" data-element="fake-checkbox"></span>
+        </div>
+        <div>
+            <p class="info_chexbox">
+                Подтверждаю, что ознакомился и согласен
+                с условиями <a class="politic" data-element="politic-link">политики конфиденциальности.</a> </p>
+        </div>
+    </label>
+    <label for="form-submit" class="white_arrow">
+        <input id="form-submit" type="submit" value="Заказать консультацию" class="btn_call_me"></input>
+    </label>
+</form>
+<script src="../form/form.js"></script>

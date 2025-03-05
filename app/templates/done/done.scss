@@ -1,0 +1,121 @@
+@import "../../_config";
+
+.padding {
+	font-size: 10px;
+	color: $gray;
+	margin-left: 42px;
+	margin-top: 10px;
+}
+
+.orange_padding {
+	font-size: 10px;
+	color: $accent;
+}
+
+.inside {
+
+	margin: 0 auto;
+	background-image: url(../../public/images/circle.png);
+	height: 820px;
+	width: 820px;
+}
+
+.big_text {
+	text-align: center;
+	font-size: 32px;
+	display: block;
+	position: relative;
+}
+
+.small_text {
+	text-align: center;
+	padding: 0 250px;
+	color: $gray;
+	font-size: 20px;
+	line-height: normal;
+	position: relative;
+	margin-top: 30px;
+	margin-bottom: 0px;
+}
+
+.check_mark {
+	display: block;
+	position: relative;
+	margin: 20px auto;
+	padding-top: 250px;
+}
+
+.social-icons {
+	display: flex;
+	justify-content: center;
+	list-style: none;
+	margin-top: 40px;
+	padding-left: 0;
+	position: relative;
+}
+
+.li-icons {
+	list-style-type: none;
+	margin: 0px 30px;
+}
+
+@media (max-width: 1300px) {
+	.inside {
+		width: 615px;
+		height: 615px;
+		background-size: 615px 601.5px;
+	}
+
+	.big_text {
+		font-size: 31.5px;
+		bottom: 60px;
+	}
+
+	.small_text {
+		font-size: 15px;
+		bottom: 60px;
+	}
+
+	.inside .check_mark {
+		width: 40px;
+		bottom: 50px;
+
+	}
+
+	.social-icons {
+		bottom: 80px;
+	}
+}
+
+@media (max-width: 800px) {
+	.inside {
+		width: 410px;
+		height: 410px;
+		background-size: 410px 401px;
+	}
+
+	.big_text {
+		font-size: 21px;
+		bottom: 120px;
+	}
+
+	.small_text {
+		font-size: 10px;
+		bottom: 120px;
+		padding: 0 100px;
+	}
+
+	.inside .check_mark {
+		width: 26.6px;
+		bottom: 110px;
+
+	}
+
+	.social-icons {
+		bottom: 140px;
+	}
+
+	.li_icon {
+		width: 12px;
+	}
+}

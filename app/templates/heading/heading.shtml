@@ -1,0 +1,9 @@
+<h1 class="section-heading">
+  <!--#echo var="main-black-heading" -->
+  <span class="section-heading_gray">
+    <!--#if var="main-gray-heading" ""-->
+    <!--#echo ''-->
+    <!--#else-->
+    <!--#echo var="main-gray-heading" -->
+  </span>
+</h1>

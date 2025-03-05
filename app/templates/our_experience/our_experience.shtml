@@ -1,0 +1,25 @@
+<!--#include virtual="../header/header.shtml" -->
+<section class="section">
+    <div class="section_container_content">
+        <!--#set var="main-black-heading" value="Конвертируйте " -->
+        <!--#set var="main-gray-heading" value="наш опыт в собственный успех." -->
+        <!--#include virtual="../heading/heading.shtml" -->
+        <p class="container__subtitle">CASH — создаем уникальные финансовые решения, которые ежедневно радуют
+            тысячи
+            украинцев и туристов!
+        </p>
+        <ul class="text_icon_group">
+            <li class="group__subtitle"><span class="subtitle"> 40+ специалистов с опытом более 10
+                    лет</span></li>
+            <li class="group__subtitle"> <span class="subtitle"> Устанавливаем кассы и валютоматы по все
+                    Украине</span></li>
+            <li class="group__subtitle"><span class="subtitle">Вся деятельность лицензирована НБУ</span>
+            </li>
+            <li class="group__subtitle"><span class="subtitle">Каждый год выпускаем новые продукты</span>
+            </li>
+        </ul>
+        <!--#set var="clear-button" value="Узнать больше" -->
+        <!--#include virtual="../clear-button/clear-button.shtml" -->
+    </div>
+    <img class="city_img_size" src="../../public/images/our-experience-city-animation.gif"></img>
+</section>

@@ -1,0 +1,140 @@
+@import "../../config";
+
+.section {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.section_container_content {
+  margin-bottom: 120px;
+  max-width: 560px;
+  margin-top: 120px;
+  margin-left: 80px;
+  z-index: 1;
+}
+
+.section_container_content .section-heading {
+  margin-bottom: 78px;
+}
+
+.container__subtitle {
+  font-size: 20px;
+  line-height: 23px;
+  color: $gray;
+  margin: 0;
+  margin-top: 25px;
+  margin-bottom: 60px;
+}
+
+.text_icon_group {
+  max-width: 387px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  padding-bottom: 60px;
+}
+
+.group__subtitle {
+  box-sizing: none;
+  position: relative;
+  padding-left: 60px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid $silver;
+
+  &::before {
+    position: absolute;
+    left: 0;
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.group__subtitle:first-child {
+  border-top: 1px solid $silver;
+}
+
+.subtitle {
+  font-size: 16px;
+  line-height: 20px;
+  color: $gray;
+  // max-width: 230px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.group__subtitle:nth-child(1)::before {
+  content: url(../../public/images/person.png);
+}
+
+.group__subtitle:nth-child(2)::before {
+  content: url(../../public/images/google-card.png);
+}
+
+.group__subtitle:nth-child(3)::before {
+  content: url(../../public/images/security.png);
+}
+
+.group__subtitle:nth-child(4)::before {
+  content: url(../../public/images/new-product.png);
+
+}
+
+.city-animation {
+  &-container {
+    overflow: hidden;
+    display: flex;
+    margin-top: 199px;
+  }
+
+  &-media {
+    width: 960px;
+    height: 640px;
+    justify-content: flex-end;
+  }
+}
+
+@include media-breakpoint-down(xxl) {
+  .section_container_content {
+    margin-bottom: 0;
+    max-width: 400px;
+
+    & .section-heading {
+      font-size: 35px;
+    }
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .btn_icon_link {
+    width: 250px;
+    height: 50px;
+  }
+
+  .btn_icon_link_text::after {
+    margin-left: 30px;
+  }
+
+  .section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .city-animation {
+    &-container {
+      margin-top: 10px;
+    }
+    
+    &-media {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .section_container_content {
+    width: 90%;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}

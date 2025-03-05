@@ -1,0 +1,79 @@
+@import "../../config";
+
+.wrapper_page_section {
+  width: 100%;
+  display: flex;
+  background: linear-gradient(180deg, #30363e 82.89%, #2c333b 93.2%);
+}
+
+.wrapper_page_section__container {
+  width: 50%;
+}
+
+.wrapper_section_container {
+  padding: 162px 119px;
+}
+
+.title {
+  font-size: 48px;
+  line-height: 50px;
+  display: inline-block;
+  padding-bottom: 60px;
+  color: $accent;
+  margin: 0;
+}
+
+.learn-more__subtitle {
+  color: #a5a5a5;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0;
+  max-width: 349px;
+  padding-bottom: 25px;
+}
+.to_learn_more_click_me:hover {
+  color: $snow;
+}
+
+.to_learn_more_click_me {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: $snow;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  text-decoration: none;
+  margin: 0;
+}
+
+.to_learn_more_click_me::after {
+  content: url(../../public/images/whitestrelka.svg);
+  width: 24px;
+  height: 24px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.page_section_img {
+  img {
+    width: 100%;
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  .wrapper_page_section__container {
+    width: 100%;
+  }
+  .wrapper_section_container {
+    padding: 20px;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .wrapper_page_section {
+    flex-direction: column;
+  }
+}

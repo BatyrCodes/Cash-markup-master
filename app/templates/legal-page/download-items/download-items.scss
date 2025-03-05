@@ -1,0 +1,87 @@
+@import "../../../_config";
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 500;
+  src: url("./public/fonts/Manrope-Medium.woff2");
+}
+
+.info__item {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.02em;
+  border-bottom: 1px solid $silver;
+  color: $granite;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 0px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+.docs__item_active {
+  border-bottom: none;
+  padding-bottom: 30px;
+}
+
+.item__text {
+  text-align: left;
+  width: 90%;
+  margin-bottom: 0;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.item__text_active {
+  color: $black;
+}
+.download {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.download__label {
+  color: $accent;
+  font-size: 18px;
+  text-decoration: none;
+  margin-right: 13px;
+}
+#download__label:hover {
+  color: $accent;
+}
+
+.download-icon {
+  background-image: url("./public/images/download.svg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 18px;
+  height: 20px;
+  display: flex;
+  align-self: center;
+}
+
+.download span {
+  font-size: 18px;
+  line-height: 25px;
+  font-family: "Manrope";
+  margin-right: 13px;
+}
+
+@include media-breakpoint-down(lg) {
+  .info__item {
+    font-size: 20px;
+    line-height: 20px;
+    padding: 30px 0px;
+  }
+
+  .download__label {
+    font-size: 16px;
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .download span {
+    display: none;
+  }
+}

@@ -1,0 +1,9 @@
+<!--#include virtual="../header/header.shtml" -->
+<div class="wrapper_first_content">
+  <div class="section__title">
+    <!--#set var="main-black-heading" value="Закажите персональную консультацию" -->
+    <!--#set var="main-gray-heading" value="— узнайте, как стать нашим партнером!" -->
+    <!--#include virtual="../heading/heading.shtml" -->
+  </div>
+  <!--#include virtual="../form-template/form-template.shtml" -->
+</div>

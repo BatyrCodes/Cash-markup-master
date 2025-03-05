@@ -1,0 +1,21 @@
+<!--#include virtual="../header/header.shtml" -->
+
+<p class="padding">Главная/<span class="orange_padding">Thank you page</span></p>
+
+<div class="inside">
+	<img class="check_mark" src="../../public/images/check_mark.png" art="Проблема с картинкой">
+	<h1 class="big_text">Спасибо за заявку!</h1>
+	<p class="small_text">В ближайшее время мы свяжемся с вами, что бы уточнить параметры заказа.</p>
+
+	<ul class="social-icons">
+		<li class="li-icons"><a class="social-icon-linkedin" href="#" title="..." target="_blank" rel="noopener"><img class="li_icon"
+					src="../../public/images/linkedin_ikon.png"></a></li>
+		<li class="li-icons"><a class="social-icon-instagram" href="#" title="..." target="_blank" rel="noopener"><img class="li_icon"
+					src="../../public/images/instagram_icon.png"></a></li>
+		<li class="li-icons"><a class="social-icon-fb" href="#" title="..." target="_blank" rel="noopener"><img class="li_icon"
+					src="../../public/images/facebook_icon.png"></a></li>
+
+	</ul>
+</div>
+
+<!--#include virtual="../footer/footer.shtml" -->

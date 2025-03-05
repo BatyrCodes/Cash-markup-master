@@ -1,0 +1,24 @@
+@import '../../_config';
+.section-heading {
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 50px;
+  letter-spacing: -0.02em;
+  color: $granite;
+}
+
+.section-heading_gray {
+  color: $gray;
+}
+
+@include media-breakpoint-down(lg) {
+  .section-heading {
+    font-size: 35px;
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .section-heading {
+    font-size: 27px;
+  }
+}

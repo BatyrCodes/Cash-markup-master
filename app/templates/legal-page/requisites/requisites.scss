@@ -1,0 +1,36 @@
+@import "../../../_config";
+.info__label {
+  font-size: 14px;
+  line-height: 24px;
+  color: $gray;
+  margin-bottom: 2px;
+  font-weight: 400;
+}
+
+.contact-info__text {
+  font-size: 26px;
+  line-height: 32px;
+  color: $granite;
+  text-decoration: none;
+  margin-bottom: 25px;
+}
+
+.contact-info__text_orange:hover {
+  color: $accent;
+}
+
+.contact-info__text_orange {
+  color: $accent;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 100px;
+}
+
+@include media-breakpoint-down(lg) {
+  .contact-info__text {
+    font-size: 20px;
+  }
+}

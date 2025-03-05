@@ -1,0 +1,13 @@
+<!--#include virtual="../header/header.shtml" -->
+
+<div class="info__heading-container">
+  <main class="container">
+    <!--#include virtual="./calculator/calculator.shtml" -->
+    <!--#include virtual="./search/search.shtml" -->
+  </main>
+</div>
+<div class="container">
+  <!--#include virtual="./information/information.shtml" -->
+</div>
+<script src="../../app.min.js"></script>
+<!--#include virtual="../footer/footer.shtml" -->

@@ -1,0 +1,22 @@
+<!--#include virtual="../header/header.shtml" -->
+<section class="wrapper_container_cash">
+  <div class="cash_wrapper">
+    <!--#set var="main-black-heading" value="Кассы." -->
+    <!--#set var="main-gray-heading" value="Cash." -->
+    <!--#include virtual="../heading/heading.shtml" -->
+    <p class="cash_subtitle">
+      Премиальные классы для обмена валют, пополнения мобильных, банковских карт
+      и других платежей.
+    </p>
+    <ul class="cash_list">
+      <li class="cash_list_item_icon"></li>
+      <li class="cash_list_item_icon"></li>
+      <li class="cash_list_item_icon"></li>
+    </ul>
+  </div>
+  <img
+    src="../../public/images/exchange_cash.png"
+    alt=""
+    class="cash_exchange"
+  />
+</section>

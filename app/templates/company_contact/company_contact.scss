@@ -1,0 +1,74 @@
+@import "../../config";
+
+.page_section__contact {
+  background-color: $smoke;
+  padding: 10px 80px 94px 80px;
+}
+
+.contact__link {
+  font-size: 10px;
+  line-height: 11px;
+  color: $gray;
+  text-decoration: none;
+}
+
+.contact__link:hover,
+.section_link:hover {
+  color: $accent;
+}
+
+.link__orang {
+  color: $accent;
+}
+
+// From heading
+.page_section__contact .section-heading {
+  margin-top: 39px;
+  padding-bottom: 60px;
+}
+
+.contact__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  // justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.contact_list__item {
+  padding: 30px 50px 30px 0px;
+}
+
+.item_subtitle {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 24px;
+  color: $gray;
+  margin: 0;
+  padding: 0;
+}
+
+.item_title {
+  font-size: 26px;
+  line-height: 32px;
+  max-width: 387px;
+  color: $granite;
+  margin: 0;
+  padding: 0;
+}
+@include media-breakpoint-down(sm) {
+  .page_section__contact {
+    padding: 20px;
+
+    .section-heading {
+      padding-bottom: 30px;
+    }
+  }
+  .contact_list__item {
+    padding: 0px 30px 30px 0px;
+  }
+  .item_title {
+    font-size: 24px;
+  }
+}

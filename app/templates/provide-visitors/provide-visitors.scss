@@ -1,0 +1,115 @@
+@import "../../config";
+
+.visitors-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: $whisper;
+    padding: 0px 81px;
+
+    &__change_money {
+        width: 60%;
+        margin: 120px 0px;
+    }
+
+    &__subtitle {
+        font-size: 16px;
+        line-height: 20px;
+        color: $gray;
+        padding-bottom: 40px;
+        margin: 0;
+        margin-top: 25px;
+        letter-spacing: 1px;
+    }
+
+    &__general-icon {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        margin-top: 60px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+    &__icon-subtitle {
+        font-size: 16px;
+        line-height: 40px;
+        color: $gunmetal;
+        padding-left: 50px;
+        position: relative;
+        display: flex;
+        align-items: center;
+
+        &::before {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            left: 0;
+        }
+    }
+
+    &__img {
+        background-size: cover;
+        background-position: center;
+        width: 40%;
+        margin-top: 100px;
+        height: 100%;
+    }
+}
+
+
+$icons: "../../public/images/hotel.svg""../../public/images/railway-station.svg""../../public/images/the-airport.svg""../../public/images/trs.svg"
+    "../../public/images/supermarket.svg""../../public/images/restaurants.svg""../../public/images/night-clubs.svg""../../public/images/residential-complexes.svg";
+
+@for $i from 1 through 8 {
+    .visitors-container__icon-subtitle:nth-child(#{$i})::before {
+        content: url(nth($icons, $i));
+    }
+}
+
+
+
+@include media-breakpoint-down(xl) {
+    .visitors-container__general-icon {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+    }
+}
+
+@include media-breakpoint-down(lg) {
+    .visitors-container {
+        flex-direction: column;
+
+        &__change_money {
+            width: 100%;
+            margin: 60px 0px;
+        }
+
+        &__img {
+            width: 100%;
+            margin: 0;
+        }
+    }
+
+
+}
+
+@include media-breakpoint-down(md) {
+    .visitors-container {
+        padding: 0px 20px;
+    }
+}
+
+@include media-breakpoint-down(sm) {
+    .visitors-container {
+        padding: 0px 20px;
+
+        &__general-icon {
+            grid-template-columns: repeat(1, 1fr);
+            grid-template-rows: repeat(8, 1fr);
+        }
+    }
+
+
+}

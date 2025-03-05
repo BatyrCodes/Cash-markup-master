@@ -1,0 +1,18 @@
+<section class="main_wrapper__container">
+  <div class="container__main_wrapper">
+    <!--#set var="main-black-heading" value="CASH." -->
+    <!--#set var="main-gray-heading" value="Создаем  инновационные финтех решения." -->
+    <!--#include virtual="../heading/heading.shtml" -->
+    <p class="main_wrapper__subtitle">
+      Сеть технологичных валютоматов <br />
+      и премиальных касс для обмена валют.
+    </p>
+    <ul class="main_wrapper__list">
+      <li class="main_wrapper__list__item">£</li>
+      <li class="main_wrapper__list__item">€</li>
+      <li class="main_wrapper__list__item">$</li>
+      <li class="main_wrapper__list__item">₴</li>
+    </ul>
+  </div>
+  <img class="img_create_cash" src="../../public/images/create_cash.png" alt="" />
+</section>

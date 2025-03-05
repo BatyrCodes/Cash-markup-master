@@ -1,0 +1,201 @@
+@import '../../config';
+
+.page_container_cash {
+    width: 100%;
+    padding: 80px 80px 120px;
+    border-radius: 0px 0px 20px 20px;
+}
+
+.page_container_cash .section-heading {
+    max-width: 525px;
+    padding-bottom: 60px;
+}
+
+.page_container_cash__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.group_subtitle_and_input {
+    display: flex;
+    align-items: center;
+}
+
+.cash__wrapper__subtitle {
+    font-size: 20px;
+    line-height: 32px;
+    color: $gunmetal;
+}
+
+.checbox_in {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.checbox_in {
+    position: relative;
+    width: 71px;
+    height: 39px;
+    -webkit-appearance: none;
+    outline: none;
+    background: $whisper;
+    border-radius: 20px;
+    transition: .5s;
+}
+
+.checbox_in::before {
+    content: '';
+    position: absolute;
+    width: 31px;
+    height: 31px;
+    border-radius: 20px;
+    left: 3px;
+    top: 12%;
+    background: $accent;
+    transition: .5s;
+    transform: scale(1.1);
+}
+
+.checbox_in:checked:before {
+    left: 37px;
+}
+
+.wrapper_in_btn {
+    position: relative;
+}
+
+.form_input {
+    height: 60px;
+    border: none;
+    background-color: $whisper;
+    border-radius: 10px;
+    padding: 20px 280px 20px 58px;
+    font-size: 20px;
+}
+
+.form_input::placeholder {
+color: $aluminum;
+}
+
+.wrapper_in_btn::before {
+    position: absolute;
+    content: url(../../public/images/serch.svg);
+    height: 24px;
+    width: 24px;
+    top: 18px;
+    left: 24px
+}
+
+.serch_btn {
+    position: absolute;
+    height: 52px;
+    padding: 17px 116px 17px 18px;
+    border: none;
+    background: $accent;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: $snow;
+    border-radius: 7px;
+    top: 4px;
+    bottom: 0;
+    right: 5px;
+}
+
+.serch_btn::before {
+    position: absolute;
+    content: url(../../public/images/whitestrelka.svg);
+    left: 80%;
+    height: 24px;
+    width: 24px;
+    top: 15px;
+}
+
+.serch_btn::after {
+    position: absolute;
+    content: url(../../public/images/filter.svg);
+    right: 110%;
+    height: 24px;
+    width: 24px;
+    top: 15px;
+}
+
+.location {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: $whisper;
+    border-radius: 100%;
+    border: none;
+    position: relative;
+}
+
+.location::before {
+    position: absolute;
+    content: url(../../public/images/location.svg);
+    width: 24px;
+    height: 24px;
+}
+
+.card_location {
+    width: 100%;
+    margin-top: 40px;
+}
+
+
+@include media-breakpoint-down(lg) {
+
+    .page_container_cash {
+        padding: 80px 80px 90px;
+    }
+
+    .wrapper_in_btn {
+        margin-top: 20px;
+    }
+
+    .location {
+        display: none;
+    }
+}
+
+@include media-breakpoint-down(md) {
+    .page_container_cash {
+        padding: 20px 20px 60px;
+    }
+
+
+}
+
+@include media-breakpoint-down(sm) {
+    .page_container_cash__wrapper {
+        flex-direction: column;
+    }
+
+    .serch_btn {
+        padding: 17px 20px 17px 18px;
+    }
+
+    .form_input {
+        padding: 20px 35px 20px 35px;
+    }
+
+    .serch_btn::after {
+        display: none;
+    }
+
+    .serch_btn::before {
+        display: none;
+    }
+
+    .wrapper_in_btn::before {
+        left: 5px
+    }
+    .page_container_cash {
+        padding: 20px 20px 30px;
+    }
+}

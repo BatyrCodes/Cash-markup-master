@@ -1,0 +1,18 @@
+<section class="info-search__block">
+  <!--#set var="main-black-heading" value=" Юридическая" -->
+  <!--#set var="main-gray-heading" value="информация" -->
+  <!--#include virtual="../../heading/heading.shtml" -->
+
+  <div class="input__block">
+    <div class="search-icon"></div>
+    <input
+      type="text"
+      class="info__search info__input"
+      placeholder="Введите название юридического документа"
+    />
+    <button class="search-button">
+      <p class="search-button__text">Найти</p>
+      <div class="arrow-icon"></div>
+    </button>
+  </div>
+</section>

@@ -1,0 +1,6 @@
+<li class="info__item docs__item">
+  <p class="item__text">
+    <!--#echo var="info-heading" -->
+  </p>
+  <div class="plus"></div>
+</li>

@@ -1,0 +1,7 @@
+<li class="info__item download__item">
+  <p class="item__text"><!--#echo var="docs-name" --></p>
+  <div class="download">
+    <span class="download__label">Скачать</span>
+    <div class="download-icon"></div>
+  </div>
+</li>
